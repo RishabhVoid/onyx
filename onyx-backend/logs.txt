@@ -1,0 +1,13 @@
+c:\Users\Rishabh\Documents\heck\onyx-backend\retrieval\hybrid_retriever.py:14:1: 'config.RERANK_TOP_N' imported but unused
+c:\Users\Rishabh\Documents\heck\onyx-backend\ingestion\uploader.py:7:1: 'shutil' imported but unused
+c:\Users\Rishabh\Documents\heck\onyx-backend\ingestion\handlers\github_handler.py:62:9: 'itertools' imported but unused
+c:\Users\Rishabh\Documents\heck\onyx-backend\ingestion\handlers\github_handler.py:176:15: f-string is missing placeholders
+c:\Users\Rishabh\Documents\heck\onyx-backend\ingestion\handlers\github_handler.py:179:15: f-string is missing placeholders
+c:\Users\Rishabh\Documents\heck\onyx-backend\ingestion\handlers\github_handler.py:182:15: f-string is missing placeholders
+c:\Users\Rishabh\Documents\heck\onyx-backend\ingestion\handlers\github_handler.py:194:19: f-string is missing placeholders
+c:\Users\Rishabh\Documents\heck\onyx-backend\ingestion\handlers\github_handler.py:213:15: f-string is missing placeholders
+c:\Users\Rishabh\Documents\heck\onyx-backend\ingestion\handlers\github_handler.py:268:15: f-string is missing placeholders
+c:\Users\Rishabh\Documents\heck\onyx-backend\ingestion\handlers\link_handler.py:15:1: 'time' imported but unused
+c:\Users\Rishabh\Documents\heck\onyx-backend\ingestion\storage\mongo_vector_store.py:19:1: 'typing.Optional' imported but unused
+c:\Users\Rishabh\Documents\heck\onyx-backend\ingestion\storage\mongo_vector_store.py:25:1: 'db.mongo._clean' imported but unused
+c:\Users\Rishabh\Documents\heck\onyx-backend\ingestion\storage\pinecone_store.py:20:1: 'os' imported but unused

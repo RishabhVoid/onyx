@@ -1,0 +1,29 @@
+name: onyx_android_app
+description: "Onyx — AI RAG assistant for Android"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_dotenv: ^5.1.0
+  http: ^1.2.2
+  provider: ^6.1.2
+  flutter_markdown: ^0.7.4+1
+  file_picker: ^8.1.2
+  google_fonts: ^6.2.1
+  shimmer: ^3.0.0
+  flutter_math_fork: ^0.7.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env

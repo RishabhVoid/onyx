@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+httpx
+python-multipart
+pymupdf
+python-docx
+crawl4ai
+PyGithub
+openai
+langchain
+langchain-openai
+langchain-community
+langchain-experimental
+pymongo[srv]
+numpy
